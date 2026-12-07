@@ -1,11 +1,11 @@
-from setuptools import setup
+from setuptools import setup, find_packages
 
 setup(
     name='svp',
     version='0.1.0',
     author='Cody Coleman',
     author_email='cody@cs.stanford.edu',
-    packages=['svp'],
+    packages=find_packages(include=['svp', 'svp.*']),
     install_requires=[
         'typing_extensions',
         'click~=7.0',
